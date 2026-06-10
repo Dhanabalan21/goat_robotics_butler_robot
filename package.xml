@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>butler_robot</name>
+  <version>0.0.1</version>
+
+  <description>Butler Robot Navigation System</description>
+
+  <maintainer email="dhanabalan@todo.todo">dhanabalan</maintainer>
+
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+  <depend>nav2_msgs</depend>
+  <depend>geometry_msgs</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+
+</package>
